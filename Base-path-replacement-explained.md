@@ -6,7 +6,7 @@ For instance 1 directory level deep is just the drive letter like 'c:\\'.
 Or 4 directory levels might be something like 'C:\Users\user\Downloads\\'.
 I would recommend starting with 1 and go deeper if necessary.
 
-# Example of directory depth count depth count explained:
+# Example of directory depth count depth count:
 This example torrent "save_path" has a directory depth of 5. C:\users\john_doe\Downloads\Torrents\
 1. C:
 2. users
@@ -16,7 +16,7 @@ This example torrent "save_path" has a directory depth of 5. C:\users\john_doe\D
 
 Essentially, the program looks at every "save_path" and the uses "\\" as a deliminator and then counts the depth.
 
-# How the program uses this
+# How the program uses this:
 When you specify the Directory Depth number "Please enter the number directories deep: " (for example 3), the program then looks at every "save_path" at 3 levels deep. From there, it adds any distinct values to a base path replacement list. So for instance, in this short list of Save paths:
 
 1. C:\users\john_doe\Downloads\Torrents\music\
@@ -26,7 +26,7 @@ When you specify the Directory Depth number "Please enter the number directories
 5. d:\
 6. c:\temp\
 
-Telling the program to do 3 directories deep will yield this:
+Telling the program to do 3 directories deep will yield this list of base paths:
 
 1. C:\users\john_doe\Downloads\
 2. z:\repository\linux_distros\
